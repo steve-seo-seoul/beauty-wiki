@@ -21,3 +21,4 @@ sources: []
 - 2026-12-22 | 점검 | `outputs/report/미국 진출 전략 보고서.md`의 주요 주장·수치를 raw/ 원본과 대조: 원본 수치 불일치 0건, 표현·근거 보완 8건 수정안 제안(승인 대기, 보고서 미수정)
 - 2026-12-22 | 산출물 | `outputs/report/미국 진출 전략 보고서.md`에 원본 대조 수정안 8건 전부 반영(사용자 승인): 시엘로아 차별화·설문 해석·가격 구간 표현 수정, 라벨 수정 조건 추가, 원가 출처 교체 등
 - 2026-12-22 | 산출물 | `outputs/report/미국 진출 전략 보고서.md` 5장에 크리에이터 내부 비교 결과 확인 필요 문구 추가(사용자 승인)
+- 2026-12-22 | 설정 | 외부 스킬 frontend-slides(github.com/zarazhangrui/frontend-slides, 커밋 9906a34)를 `.claude/skills/frontend-slides/`에 프로젝트 범위로 설치
